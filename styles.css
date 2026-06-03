@@ -1,0 +1,145 @@
+:root {
+  --bg: #f7f9fc;
+  --surface: #ffffff;
+  --text: #1f2937;
+  --muted: #4b5563;
+  --border: #d1d5db;
+  --accent: #2563eb;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.app-shell {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+header {
+  padding: 1rem 1.25rem;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.title-group h1 {
+  margin: 0;
+  font-size: 1.35rem;
+}
+
+.title-group p {
+  margin: 0.35rem 0 0;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.control-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.control-group label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0;
+  cursor: pointer;
+  font-size: 0.95rem;
+}
+
+.control-group input[type="checkbox"] {
+  cursor: pointer;
+}
+
+select {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: 0.5rem;
+  background: white;
+  color: var(--text);
+  font-size: 0.95rem;
+}
+
+main {
+  flex: 1;
+  min-height: 0;
+  position: relative;
+}
+
+#map {
+  width: 100%;
+  height: calc(100vh - 92px);
+}
+
+.office-panel {
+  position: absolute;
+  top: 110px;
+  right: 1rem;
+  width: 280px;
+  max-height: calc(100vh - 140px);
+  overflow-y: auto;
+  background: rgba(255, 255, 255, 0.96);
+  border: 1px solid rgba(148, 163, 184, 0.35);
+  border-radius: 1rem;
+  box-shadow: 0 16px 40px rgba(15, 23, 42, 0.08);
+  padding: 1rem;
+  z-index: 1000;
+}
+
+.office-panel h2 {
+  margin: 0 0 0.75rem;
+  font-size: 1rem;
+  color: var(--text);
+}
+
+.office-panel form {
+  display: grid;
+  gap: 0.16rem;
+}
+
+.office-panel label {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.22rem 0.4rem;
+  border-radius: 0.45rem;
+  background: #f8fafc;
+  color: var(--text);
+  cursor: pointer;
+  font-size: 0.88rem;
+}
+
+.office-panel input[type="radio"] {
+  accent-color: var(--accent);
+}
+
+.leaflet-control-geocoder-form input {
+  width: 220px;
+}
+
+.leaflet-control-geocoder-icon {
+  display: none;
+}
